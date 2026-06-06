@@ -1,0 +1,28 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+<style>
+    .home-banner {
+        width: 100%; /* Fill container width */
+        height: auto; /* Maintain aspect ratio */
+        max-height: 90vh; /* Max height 90% viewport */
+        object-fit: cover; /* Crop if needed */
+        display: block;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        margin-bottom: 20px;
+    }
+
+    .home-heading {
+        text-align: center;
+        font-size: 2.5rem;
+        color: #333;
+        margin-bottom: 15px;
+        font-weight: bold;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+</style>
+<div class="jumbotron">
+    <h1 class="home-heading">Welcome to Inventory Management System</h1>
+    <img src="~/Content/themes/base/images/futuristic-technology-concept.png" class="home-banner" alt="Futuristic Technology" />
+</div>
